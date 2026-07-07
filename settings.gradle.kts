@@ -71,17 +71,10 @@ includeBuild("build-logic")
 
 include("worldedit-libs")
 
-listOf("1.20.2", "1.20.4", "1.20.6", "1.21").forEach {
-    include("worldedit-bukkit:adapters:adapter-$it")
-}
-
-listOf("bukkit", "core", "fabric", "neoforge", "sponge", "cli").forEach {
+listOf("core", "fabric", "neoforge", "sponge", "cli").forEach {
     include("worldedit-libs:$it")
     include("worldedit-$it")
 }
-include("worldedit-mod")
 include("worldedit-libs:core:ap")
 
 include("worldedit-core:doctools")
-
-include("verification")

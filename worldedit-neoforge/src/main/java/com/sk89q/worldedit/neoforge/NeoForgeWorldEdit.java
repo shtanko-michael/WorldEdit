@@ -151,7 +151,8 @@ public class NeoForgeWorldEdit {
 
         config = new NeoForgeConfiguration(this);
 
-        this.provider = new NeoForgePermissionsProvider.VanillaPermissionsProvider(platform);
+        this.provider = new NeoForgePermissionsProvider.NativePermissionApiProvider(
+            new NeoForgePermissionsProvider.VanillaPermissionsProvider(platform));
     }
 
     private void setupRegistries(MinecraftServer server) {
